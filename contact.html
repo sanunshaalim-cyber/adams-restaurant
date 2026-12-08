@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Adam's Juice Bar & Restaurant</title>
+<meta name="description" content="Opening hours, location, WhatsApp ordering and catering enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="Adam's Juice Bar and Restaurant logo"><span>Adam's</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <ul id="navList"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
+  </div>
+</header>
+
+<div class="page-title"><div class="container">
+  <div class="eyebrow">Contact</div>
+  <h1>Find us, call us, order</h1>
+  <p>Order on WhatsApp, or send a catering or general enquiry by email.</p>
+</div></div>
+
+<section><div class="container"><div class="grid cols-2">
+  <div>
+    <h2>Get in touch</h2>
+    <ul class="info-list" style="margin-top:18px">
+      <li><strong>Address</strong>Adam's Juice Bar &amp; Restaurant, Pallickal, Kerala 695604, India</li>
+      <li><strong>Phone</strong><a href="tel:+919000012345">+91 90000 12345</a></li>
+      <li><strong>WhatsApp (orders and delivery)</strong><a href="https://wa.me/919000012346?text=Hi%20Adam%27s%21%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">+91 90000 12346</a></li>
+      <li><strong>Email (general enquiries)</strong><a href="mailto:hello@adams-restaurant.example">hello@adams-restaurant.example</a></li>
+      <li><strong>Email (catering)</strong><a href="mailto:catering@adams-restaurant.example">catering@adams-restaurant.example</a></li>
+    </ul>
+    <div class="fake-note">Phone, WhatsApp and email are sample details for this project.</div>
+    <h3 style="margin-top:30px">Opening hours</h3>
+    <table class="hours" style="margin-top:8px">
+      <tr><td>Monday &ndash; Thursday</td><td>11:00 AM &ndash; 11:00 PM</td></tr>
+      <tr><td>Friday</td><td>11:00 AM &ndash; 11:30 PM</td></tr>
+      <tr><td>Saturday &ndash; Sunday</td><td>11:00 AM &ndash; 11:30 PM</td></tr>
+    </table>
+    <div class="fake-note">Sample hours for this project.</div>
+  </div>
+  <div class="card">
+    <h2 style="font-size:1.5rem">Catering and enquiries</h2>
+    <p class="muted" style="margin-bottom:18px">Fill this in and your email app will open with the message ready to send.</p>
+    <form id="enquiryForm" novalidate>
+      <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" required><div class="error">Please enter your name.</div></div>
+      <div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" required><div class="error">Please enter a valid email.</div></div>
+      <div class="field"><label for="type">Enquiry type</label>
+        <select id="type" name="type"><option>Catering</option><option>Table / group booking</option><option>General enquiry</option></select></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea><div class="error">Please write a short message.</div></div>
+      <button class="btn" type="submit">Send enquiry</button>
+      <div class="form-msg" id="formMsg">Opening your email app&hellip;</div>
+    </form>
+  </div>
+</div></div></section>
+
+<section class="alt"><div class="container">
+  <div class="section-head"><h2>Where we are</h2><p class="muted">Pallickal, Kerala 695604</p></div>
+  <iframe class="map" title="Map of Pallickal, Kerala" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+    src="https://maps.google.com/maps?q=Pallickal%2C%20Kerala%20695604&amp;output=embed"></iframe>
+</div></section>
+
+<footer class="site">
+  <div class="container foot">
+    <div>
+      <strong>Adam's Juice Bar &amp; Restaurant</strong><br>
+      Pallickal, Kerala 695604, India<br>
+      Est. 2016
+    </div>
+    <div>
+      <a href="index.html">Home</a> &middot; <a href="about.html">About Us</a> &middot; <a href="menu.html">Menu</a> &middot; <a href="contact.html">Contact</a>
+      <div class="fake-note">Student project website. Phone, WhatsApp, email and menu prices are sample details.</div>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919000012346?text=Hi%20Adam%27s%21%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp Us</a>
+<script src="script.js"></script>
+</body>
+</html>
